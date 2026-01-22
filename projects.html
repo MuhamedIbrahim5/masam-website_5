@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Projects | Mesam Contracting</title>
+    <link rel="stylesheet" href="styles-v2.css">
+    <link rel="stylesheet" href="projects.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+
+    <body>
+        <!-- Header -->
+        <header class="header-transparent scrolled">
+            <!-- Top Bar -->
+            <div class="top-bar">
+                <div class="container">
+                    <div class="top-bar-left">
+                        <div class="top-bar-contact">
+                            <i class="fas fa-envelope"></i>
+                            <span>coo@masam.pw</span>
+                        </div>
+                        <div class="top-bar-contact">
+                            <i class="fas fa-phone"></i>
+                            <span dir="ltr">+966 53 767 0058</span>
+                        </div>
+                    </div>
+                    <div class="top-bar-right">
+                        <a href="#" class="social-icon" aria-label="LinkedIn">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="#" class="social-icon" aria-label="Facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="social-icon" aria-label="Twitter">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="social-icon" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Main Navigation -->
+            <nav class="navbar">
+                <div class="container">
+                    <div class="logo">
+                        <img src="images/logo.png" alt="مسام للمقاولات" class="logo-image"
+                            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="logo-fallback" style="display: none;">
+                            <i class="fas fa-building"></i>
+                            <span data-i18n="logo_name">مسام للمقاولات</span>
+                        </div>
+                    </div>
+                    <ul class="nav-menu">
+                        <li><a href="index.html" data-i18n="nav_home">الرئيسية</a></li>
+                        <li><a href="services.html" data-i18n="nav_services">خدماتنا</a></li>
+                        <li><a href="about.html" data-i18n="nav_about">من نحن</a></li>
+                        <li><a href="projects.html" class="active" data-i18n="nav_projects">مشاريعنا</a></li>
+                        <li><a href="investors.html" data-i18n="nav_investors">للمستثمرين</a></li>
+                        <li><a href="contact.html" data-i18n="nav_contact">اتصل بنا</a></li>
+                    </ul>
+                    <div class="lang-switcher">
+                        <div class="lang-current" onclick="toggleLangDropdown()">
+                            <span id="current-lang-text">English</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="lang-dropdown">
+                            <div class="lang-option active" data-lang="en" onclick="selectLanguage('en', 'English')">
+                                <span>English</span>
+                                <i class="fas fa-check"></i>
+                            </div>
+                            <div class="lang-option" data-lang="ar" onclick="selectLanguage('ar', 'العربية')">
+                                <span>العربية</span>
+                                <i class="fas fa-check" style="opacity: 0;"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="hamburger">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </div>
+            </nav>
+        </header>
+
+        <!-- Page Header -->
+        <section class="page-header">
+            <div class="container">
+                <h1><i class="fas fa-project-diagram"></i> <span data-i18n="projects_page_title">مشاريعنا المنفذة</span>
+                </h1>
+                <div class="breadcrumb">
+                    <a href="index.html" data-i18n="breadcrumb_home">الرئيسية</a>
+                    <span>/</span>
+                    <span data-i18n="breadcrumb_projects">المشاريع</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section class="projects-section">
+            <div class="container">
+                <!-- Section Introduction -->
+                <div class="section-intro">
+                    <h2 data-i18n="projects_intro_title">إنجازاتنا تتحدث عنا</h2>
+                    <p data-i18n="projects_intro_desc">
+                        نفخر بتنفيذ العديد من المشاريع الكبرى في المملكة العربية السعودية، والتي تعكس خبرتنا العميقة
+                        والتزامنا بأعلى معايير الجودة والإتقان في جميع مراحل التنفيذ.
+                    </p>
+                </div>
+
+                <!-- Project 1: Higher Technical Institute -->
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3 data-i18n="project1_header_title">المعهد العالي التقني للبنات بوادي الدواسر</h3>
+                        <p data-i18n="project1_header_subtitle">Higher Technical Institute for Girls in Wadi Al-Dawasir
+                        </p>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-images">
+                            <div class="project-image-main">
+                                <i class="fas fa-university"></i>
+                            </div>
+                            <div class="project-image-small">
+                                <i class="fas fa-door-open"></i>
+                            </div>
+                            <div class="project-image-small">
+                                <i class="fas fa-building"></i>
+                            </div>
+                        </div>
+                        <div class="project-details">
+                            <h4><i class="fas fa-info-circle"></i> <span data-i18n="project1_about_title">نبذة عن
+                                    المشروع</span></h4>
+                            <p class="project-description" data-i18n="project1_desc">
+                                يتكون مشروع المعهد العالي التقني للبنات بوادي الدواسر من مبنى الكلية (المبنى التعليمي)،
+                                ومبنى المكتبة، ومبنى الكافتيريا، والعديد من المباني المساعدة، ومبنى الدعم، والطرقات،
+                                واللوحات الإرشادية، وشبكة الكهرباء، وشبكة تصريف مياه الأمطار، وشبكة الصرف الصحي،
+                                ومحطة معالجة مياه الصرف الصحي، والسور والبوابات وغرف الحراسة.
+                            </p>
+                            <div class="project-specs">
+                                <h5 data-i18n="project1_scope_title">نطاق الأعمال المنفذة:</h5>
+                                <ul>
+                                    <li><i class="fas fa-check-circle"></i> <span data-i18n="project1_item1">المبنى
+                                            التعليمي
+                                            الرئيسي بكامل تجهيزاته</span></li>
+                                    <li><i class="fas fa-check-circle"></i> <span data-i18n="project1_item2">مبنى
+                                            المكتبة
+                                            ومبنى الكافتيريا</span></li>
+                                    <li><i class="fas fa-check-circle"></i> <span data-i18n="project1_item3">المباني
+                                            المساعدة ومباني الدعم</span></li>
+                                    <li><i class="fas fa-check-circle"></i> <span data-i18n="project1_item4">شبكة
+                                            الكهرباء
+                                            الكاملة</span></li>
+                                    <li><i class="fas fa-check-circle"></i> <span data-i18n="project1_item5">شبكة تصريف
+                                            مياه
+                                            الأمطار</span></li>
+                                    <li><i class="fas fa-check-circle"></i> <span data-i18n="project1_item6">شبكة الصرف
+                                            الصحي ومحطة المعالجة</span></li>
+                                    <li><i class="fas fa-check-circle"></i> <span data-i18n="project1_item7">الطرقات
+                                            واللوحات الإرشادية</span></li>
+                                    <li><i class="fas fa-check-circle"></i> <span data-i18n="project1_item8">السور
+                                            والبوابات
+                                            وغرف الحراسة</span></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2: Al-Jouf University Infrastructure Phase 2 -->
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3 data-i18n="project2_header_title">مشروع البنية التحتية المرحلة الثانية - جامعة الجوف</h3>
+                        <p data-i18n="project2_header_subtitle">Infrastructure Project, Phase Two - Al-Jouf University
+                        </p>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-images">
+                            <div class="project-image-main">
+                                <i class="fas fa-road"></i>
+                            </div>
+                            <div class="project-image-small">
+                                <i class="fas fa-bolt"></i>
+                            </div>
+                            <div class="project-image-small">
+                                <i class="fas fa-water"></i>
+                            </div>
+                        </div>
+                        <div class="project-details">
+                            <h4><i class="fas fa-info-circle"></i> <span data-i18n="project2_about_title">نبذة عن
+                                    المشروع</span></h4>
+                            <p class="project-description" data-i18n="project2_desc">
+                                يشمل نطاق العمل لمشروع البنية التحتية المرحلة الثانية لجامعة الجوف أعمال المساحة وتسوية
+                                الأرض،
+                                وتمديد خطوط الكابلات متوسطة الجهد تحت الأرض، وأعمال شبكة الكهرباء والمحطات الفرعية وخطوط
+                                الطاقة،
+                                وأعمال شبكة الصرف الصحي ومحطة معالجة الصرف الصحي وشبكة مياه الشرب ومعالجة الصرف الصحي،
+                                ومياه الأمطار والطرقات والأرصفة وإشارات المرور وغرف الحراسة ومناطق خضراء والأسوار.
+                            </p>
+                            <div class="project-specs">
+                                <h5 data-i18n="project2_scope_title">نطاق الأعمال المنفذة:</h5>
+                                <ul>
+                                    <li><i class="fas fa-check-circle"></i> <span data-i18n="project2_item1">أعمال
+                                            المساحة
+                                            وتسوية الأرض</span></li>
+                                    <li><i class="fas fa-check-circle"></i> <span data-i18n="project2_item2">تمديد خطوط
+                                            الكابلات متوسطة الجهد تحت الأرض</span></li>
+                                    <li><i class="fas fa-check-circle"></i> <span data-i18n="project2_item3">أعمال شبكة
+                                            الكهرباء والمحطات الفرعية</span></li>
+                                    <li><i class="fas fa-check-circle"></i> <span data-i18n="project2_item4">شبكة الصرف
+                                            الصحي ومحطة المعالجة</span></li>
+                                    <li><i class="fas fa-check-circle"></i> <span data-i18n="project2_item5">شبكة مياه
+                                            الشرب
+                                            ومعالجة المياه</span></li>
+                                    <li><i class="fas fa-check-circle"></i> <span data-i18n="project2_item6">شبكة تصريف
+                                            مياه
+                                            الأمطار</span></li>
+                                    <li><i class="fas fa-check-circle"></i> <span data-i18n="project2_item7">الطرقات
+                                            والأرصفة وإشارات المرور</span></li>
+                                    <li><i class="fas fa-check-circle"></i> <span data-i18n="project2_item8">المناطق
+                                            الخضراء
+                                            والأسوار والبوابات</span></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3: Al-Jouf University Infrastructure Phases 3 & 4 -->
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3 data-i18n="project3_header_title">مشروع البنية التحتية المرحلة الثالثة والرابعة - جامعة
+                            الجوف
+                        </h3>
+                        <p data-i18n="project3_header_subtitle">Infrastructure Project, Phases Three and Four - Al-Jouf
+                            University</p>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-images">
+                            <div class="project-image-main">
+                                <i class="fas fa-network-wired"></i>
+                            </div>
+                            <div class="project-image-small">
+                                <i class="fas fa-plug"></i>
+                            </div>
+                            <div class="project-image-small">
+                                <i class="fas fa-tools"></i>
+                            </div>
+                        </div>
+                        <div class="project-details">
+                            <h4><i class="fas fa-info-circle"></i> <span data-i18n="project3_about_title">نبذة عن
+                                    المشروع</span></h4>
+                            <p class="project-description" data-i18n="project3_desc">
+                                يشمل نطاق العمل لمشروع البنية التحتية المرحلة الثالثة والرابعة لجامعة الجوف أعمال
+                                المساحة
+                                وتسوية الأرض، وتمديد خطوط الكابلات متوسطة الجهد تحت الأرض، وأعمال شبكة الكهرباء والمحطات
+                                الفرعية وخطوط الطاقة، وغرف التفتيش وغرف المفاتيح ومبنى المولد الاحتياطي.
+                            </p>
+                            <div class="project-specs">
+                                <h5 data-i18n="project3_scope_title">نطاق الأعمال المنفذة:</h5>
+                                <ul>
+                                    <li><i class="fas fa-check-circle"></i> <span data-i18n="project3_item1">أعمال
+                                            المساحة
+                                            وتسوية الأرض</span></li>
+                                    <li><i class="fas fa-check-circle"></i> <span data-i18n="project3_item2">تمديد خطوط
+                                            الكابلات متوسطة الجهد</span></li>
+                                    <li><i class="fas fa-check-circle"></i> <span data-i18n="project3_item3">أعمال شبكة
+                                            الكهرباء الكاملة</span></li>
+                                    <li><i class="fas fa-check-circle"></i> <span data-i18n="project3_item4">المحطات
+                                            الفرعية
+                                            وخطوط الطاقة</span></li>
+                                    <li><i class="fas fa-check-circle"></i> <span data-i18n="project3_item5">غرف التفتيش
+                                            وغرف المفاتيح</span></li>
+                                    <li><i class="fas fa-check-circle"></i> <span data-i18n="project3_item6">مبنى المولد
+                                            الاحتياطي</span></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Statistics -->
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <i class="fas fa-project-diagram"></i>
+                        <h4 data-i18n="stats_projects_count">+500</h4>
+                        <p data-i18n="stats_projects_label">مشروع منفذ</p>
+                    </div>
+                    <div class="stat-item">
+                        <i class="fas fa-users"></i>
+                        <h4 data-i18n="stats_clients_count">+200</h4>
+                        <p data-i18n="stats_clients_label">عميل راضٍ</p>
+                    </div>
+                    <div class="stat-item">
+                        <i class="fas fa-award"></i>
+                        <h4 data-i18n="stats_experience_count">15+</h4>
+                        <p data-i18n="stats_experience_label">سنة خبرة</p>
+                    </div>
+                    <div class="stat-item">
+                        <i class="fas fa-check-circle"></i>
+                        <h4 data-i18n="stats_quality_count">100%</h4>
+                        <p data-i18n="stats_quality_label">التزام بالجودة</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer-v2">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-col">
+                        <div class="footer-logo">
+                            <i class="fas fa-building"></i>
+                            <span data-i18n="logo_name">مسام للمقاولات</span>
+                        </div>
+                        <p data-i18n="footer_tagline">شريكك الموثوق في النجاح والتميز</p>
+                        <div class="social-links-v2">
+                            <a href="#"><i class="fab fa-facebook"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-linkedin"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                        </div>
+                    </div>
+                    <div class="footer-col">
+                        <h4 data-i18n="footer_links">روابط سريعة</h4>
+                        <ul>
+                            <li><a href="index.html" data-i18n="footer_link_home">الرئيسية</a></li>
+                            <li><a href="services.html" data-i18n="footer_link_services">خدماتنا</a></li>
+                            <li><a href="about.html" data-i18n="footer_link_about">من نحن</a></li>
+                            <li><a href="projects.html" data-i18n="footer_link_projects">مشاريعنا</a></li>
+                            <li><a href="contact.html" data-i18n="footer_link_contact">اتصل بنا</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4 data-i18n="footer_services">خدماتنا</h4>
+                        <ul>
+                            <li><a href="services.html" data-i18n="footer_service_construction">الخدمات الإنشائية</a>
+                            </li>
+                            <li><a href="services.html" data-i18n="footer_service_maintenance">خدمات الصيانة</a></li>
+                            <li><a href="services.html" data-i18n="footer_service_cleaning">خدمات النظافة</a></li>
+                            <li><a href="carwash.html" data-i18n="footer_service_carwash">مغاسل السيارات</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="footer-bottom-v2">
+                    <p>&copy; 2026 <span data-i18n="footer_copyright">مسام للمقاولات. جميع الحقوق محفوظة.</span></p>
+                </div>
+            </div>
+        </footer>
+
+        <script src="translations.js"></script>
+        <script src="script-v2.js"></script>
+    </body>
+
+</html>
